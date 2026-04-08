@@ -12,6 +12,7 @@ interface MailProps {
   subject: string;
   emailData: {};
   template: string;
+  time?:string;
 }
 
 
