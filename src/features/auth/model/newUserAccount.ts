@@ -10,10 +10,10 @@ const newUSerAccountSchema = new mongoose.Schema({
         type:mongoose.SchemaTypes.String,
 
     },
-    adsClassification:{
+    account_type:{
         type:mongoose.SchemaTypes.String,
-        enum:['Private','Commercial'],
-        default:'Commercial'
+        enum:['Buyer','Seller'],
+        default:'Buyer'
     },
     sign_for_newsletter:{
         type:mongoose.SchemaTypes.Boolean,

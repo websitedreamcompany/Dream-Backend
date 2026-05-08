@@ -44,8 +44,8 @@ export const CreateNewAccountValidationSchema = zod.object({
   "Zambia", "Zimbabwe"
 ]).optional(),
   
-      adClassification:zod.enum(['private','Commercial'],{
-        message:'Invalid ad classification provided. Must be either "private" or "Commercial".'
+      account_type:zod.enum(['Buyer','Seller'],{
+        message:'Invalid acccount type. Must be either "Buyer" or "Seller".'
       }).optional(),
       signup_for_newsletter:zod.boolean().optional()
 

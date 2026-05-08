@@ -1,5 +1,6 @@
 import express from 'express';
 import newUserRouter from '../features/auth/routes/newUserRoutes';
+import ShopRouter from '../features/shop/routes/router';
 
 const mainRouter = express.Router();
 
@@ -13,4 +14,5 @@ mainRouter.get('/health', (req, res) => {
 })
 
 mainRouter.use(newUserRouter)
+mainRouter.use('/shop',ShopRouter)
 export default mainRouter;

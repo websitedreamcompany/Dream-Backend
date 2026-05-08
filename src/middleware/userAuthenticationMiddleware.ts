@@ -19,6 +19,7 @@ export interface  AuthMiddlewareProps{
     role:string
 }
 
+console.log(process.env?.APP_SECRET_TOKEN_SIGNER_KEY)
 
  export default async  (req:TypedRequest<any>,res:TypedResponse<ResponseBodyProps>,next:NextFunction) =>{
    console.log('fired now...')
@@ -77,7 +78,7 @@ export interface  AuthMiddlewareProps{
     return
    }
  
-    req.user = {...validToken,_id:isUserValid._id!!}
+    req.user = {...validToken,_id:isUserValid._id!!,account_type:isUserValid.account_type!!}
     next()
 
 
